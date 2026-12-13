@@ -1,0 +1,10 @@
+
+{
+  "location": "Boston, Massachusetts, USA",
+  "route_date": "2018-07-24",
+  "price_date": "2018-07-23",
+  "fuel_type": "Regular Gasoline",
+  "price_usd_per_gallon": 2.874,
+  "source": "US EIA - Weekly Boston Regular Gasoline Prices",
+  "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=EMM_EPMR_PTE_YBOS_DPG"
+}

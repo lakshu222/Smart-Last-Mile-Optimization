@@ -1,0 +1,27 @@
+
+{
+    "vehicles": [
+        {
+            "id": "V1",
+            "model": "2018 Nissan NV200 Cargo",
+            "capacity_cm3": 3474477.1,
+            "city_mpg": 24.0,
+            "fuel_type": "regular_gasoline"
+        },
+        {
+            "id": "V2",
+            "model": "2018 RAM ProMaster City",
+            "capacity_cm3": 3729328.7,
+            "city_mpg": 21.0,
+            "fuel_type": "regular_gasoline"
+        },
+        {
+            "id": "V3",
+            "model": "2018 Ford Transit Connect LWB Cargo",
+            "capacity_cm3": 3641546.5,
+            "city_mpg": 20.0,
+            "fuel_type": "regular_gasoline"
+        }
+    ],
+    "note": "Representative vehicle specifications, not confirmed Amazon fleet vehicles."
+}

@@ -1,0 +1,7 @@
+{
+    "cost_per_km": 1.0,
+    "cost_unit": "normalized cost units",
+    "same_for_all_vehicles": true,
+    "distance_source": "Haversine straight-line estimate",
+    "note": "Assumed operating cost proxy, not actual Amazon fuel expenditure."
+}
